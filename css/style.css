@@ -1,0 +1,129 @@
+body {
+  margin: 0 0 0 0;
+  font-family: 'story script', cursive !important;
+}
+
+.content {
+  z-index: 3;
+  position: fixed;
+  top: 0;
+  height: 100vh;
+  width: 100vw;
+  background-color: transparent;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+#title {
+  font-size: 2em;
+  padding: 15px;
+}
+
+#desc {
+  font-size: 1.5em;
+  padding: 15px;
+}
+
+.btns {
+  height: 2em;
+  width: 80%;
+  font-size: 1em;
+  color: #E4B1A1;
+  font-family: 'story script', cursive;
+}
+
+#no {
+  position: absolute;
+  top: 90vh;
+  left: 10%;
+  color: #E8D8C3;
+  background-color: #2F2F2F;
+  border: 1px solid FFFFFF;
+}
+
+#yes {
+  position: absolute;
+  top: 85vh;
+  left: 10%;
+  z-index: 2;
+  background-color: #E4B1A1;
+  color: #FFFFFF;
+}
+
+
+#bg {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  opacity: .8;
+  height: 100vh;
+  z-index: 0;
+  background-repeat: no-repeat;
+  background-image: url(/img/bgImg.jpg);
+  background-size: cover;
+  background-position: 50%;
+  -webkit-filter: blur(1px);
+}
+
+.swal2-title,
+.swal2-content {
+  color: azure !important;
+}
+
+.swal2-popup {
+  border-radius: 15px !important;
+  height: 53vh !important;
+}
+.swal3-popup {
+  height: 70vh !important;
+  width: 75vw !important;
+}
+
+.swal2-popup *,
+.swal3-popup *,
+.swal4-popup * {
+  color: #E4B1A1 !important;
+  font-family: 'Story Script', cursive !important;
+}
+.swal2-popup:last-child{
+  color: #000 !important;
+}
+.swal3-confirm{
+  color: #ffffff !important;
+  background-color: #E4B1A1 !important;
+}
+.swal4-popup {
+  height: 90vh !important;
+  width: 80vw !important;
+}
+
+header h2 {
+  font-family: 'Story Script', cursive;
+  font-size: 80px;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #6C1B2A;
+}
+
+/*main header of page*/
+
+header h4 {
+  font-family: 'story script', cursive;
+  text-align: center;
+  color: #C03A52;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 2);
+}
+
+/* 
+#Header text  ( "Mai aapse kehna chahta hun…" ) → #C03A52  
+
+Paragraph text (baaki ka likha hua)           → #6C1B2A  
+
+Positive button background  ("Let's give us a chance") → #E4B1A1  
+Positive button text colour                             → #FFFFFF  
+
+Negative button background ("Maybe we are not meant…") → #2F2F2F  
+Negative button text colour                             → #FFFFFF
+ */
