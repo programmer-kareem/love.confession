@@ -34,7 +34,7 @@ function firstQuestion() {
     Swal.fire({
         title: CONFIG.introTitle,
         text: CONFIG.introDesc,
-        background: '#fff url("/img/introBgImage.jpg") center/contain',
+        background: '#fff url("img/introBgImage.jpg") center/contain',
         imageAlt: 'Custom image',
         width: '73vw',
         confirmButtonText: CONFIG.btnIntro
@@ -133,7 +133,7 @@ $('#yes').click(function() {
         width: 900,
         padding: '3em',
         html: "<input type='text' class='form-control' id='txtReason' onmousemove=textGenerate()  placeholder='Whyyy'>",
-        background: '#fff url("/img/introBgImage.jpg") center/cover',
+        background: '#fff url("img/introBgImage.jpg") center/cover',
         imageAlt: 'Custom image',
         customClass: {
             popup: 'swal3-popup',
@@ -146,7 +146,7 @@ $('#yes').click(function() {
             Swal.fire({
                 width: 900,
                 confirmButtonText: CONFIG.btnAccept,
-                background: '#fff url("/img/introBgImage.jpg") center/cover',
+                background: '#fff url("img/introBgImage.jpg") center/cover',
                 imageAlt: 'Custom image',
                 customClass: {
                     popup: 'swal4-popup'

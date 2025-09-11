@@ -61,7 +61,7 @@ body {
   height: 100vh;
   z-index: 0;
   background-repeat: no-repeat;
-  background-image: url(/img/bgImg.jpg);
+  background-image: url('../img/bgImg.jpg');
   background-size: cover;
   background-position: 50%;
   -webkit-filter: blur(1px);
