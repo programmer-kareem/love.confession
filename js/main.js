@@ -27,7 +27,7 @@ function init() {
      $('#no').css("left", xNo);
      $('#no').css("top", y);**/
 }
-let bgSong = new Audio('sound/yeTuneKyaKiya.mp3');
+let bgSong = document.querySelector("#firstBgSong");
 
 function firstQuestion() {
     $('.content').hide();
@@ -154,7 +154,10 @@ $('#yes').click(function() {
                 title: CONFIG.mess,
                 text: CONFIG.messDesc,
                 onClose: () => {
-                    window.location = CONFIG.messLink;
+                    $('.content').load('more.html');
+                    bgSong.pause()
+                    let secondBgSong = document.querySelector("#secondBgSong")
+                    secondBgSong.play()
                 }
             })
         }

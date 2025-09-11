@@ -14,7 +14,10 @@
     <link rel="stylesheet" type="text/css" href=" https://fonts.googleapis.com/css?family=Pacifico" />
     
     <link rel="stylesheet" href="css/style.css">
-    
+    <link rel="preload" href="/img/bgImg.jpg" as="image">
+    <link rel="preload" href="/img/introBgImage.jpg" as="image">
+    <audio id="firstBgSong" src="/sound/yeTuneKyaKiya.mp3" preload="auto"></audio>
+    <audio id="secondBgSong" src="/sound/ikLamha.mp3" preload="auto"></audio>
 </head>
 
 <body onload="loadSound()">
@@ -47,12 +50,6 @@
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@9"></script>
     <script src="./config.js"></script>
     <script src="./js/main.js"></script>
-    <script>
-        function loadSound() {
-            var audio = new Audio('/sound/confessing.mp3');
-            audio.play();
-        }
-    </script>
     
 </body>
 

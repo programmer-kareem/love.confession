@@ -5,16 +5,69 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>For My Love</title>
-  <link rel="stylesheet" href="css/more.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Story+Script&display=swap" rel="stylesheet">
+
+  <style>
+    html,
+    body {
+      min-height: 100%;
+      margin: 0;
+      overflow-y: auto;
+      font-family: 'story script', cursive !important;
+      text-align: center;
+      padding: 15px;
+      background: none;
+    }
+    .content {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      min-height: 100vh;
+      box-sizing: border-box;
+      background: transparent;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 2);
+    }
+    header h2 {
+      font-size: 40px;
+      text-align: center;
+      color: #6C1B2A;
+      margin-top: 10px;
+    }
+
+    header h4 {
+      text-align: center;
+      font-size: 30px;
+      margin-bottom: 30px;
+      color: #6C1B2A;
+    }
+
+    p {
+      font-size: 25px;
+      color: #E4B1A1;
+      font-style: bold;
+    }
+
+    #name {
+      width: 80vw;
+      height: 5vh;
+      font-size: 18px;
+      background-color: #E4B1A1;
+      color: #FFFFFF;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border: 1px solid black;
+    }
+
+    a {
+      color: #C03A52;
+    }
+  </style>
 </head>
 
-<body onload="loadSound()">
-  <div id="initialisingBtn">
-  </div>
-  <div id="bg"></div>
+<body>
   <div class="content" id="content">
     <header>
       <h2>To Mischievous Sidra 🐒</h2>
@@ -43,10 +96,25 @@
     <p>Love uh, Sidra, forever ♾️
       <br> From: Ek musafir jiski manzil aap h💗.
     </p>
-    <p>Agar aapko kuchh kehna h ya kuchh btana h to is 
-    <a href="https://instagram.com/shifa.dgaf">Instagram account</a> pe msg kr skti h.</p>
+    <p>Agar aapko kuchh kehna h ya kuchh btana h to is
+      <a href="https://instagram.com/shifa.dgaf">Instagram account</a> pe msg kr skti h.</p>
     <div id="name">Tap here to know my name</div>
   </div>
-  
-  <script src="/js/more.js"></script>
+
+  <script>
+//play iklamha
+    let isBoxOpen = false;
+    document.querySelector("#name").onclick = function () {
+      let soundEffect = new Audio("sound/mai nhi bataunga.mp3");
+      if (isBoxOpen === false) {
+        document.querySelector("#name").innerText = "Mai nhi bataunga😤";
+        soundEffect.play();
+        isBoxOpen = true;
+      } else {
+        document.querySelector("#name").innerText = "Tap here to know my name";
+        isBoxOpen = false;
+      }
+    };
+  </script>
+</body>
 </html>
