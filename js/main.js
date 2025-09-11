@@ -27,7 +27,7 @@ function init() {
      $('#no').css("left", xNo);
      $('#no').css("top", y);**/
 }
-let bgSong = new Audio('/sound/yeTuneKyaKiya.mp3');
+let bgSong = new Audio('sound/yeTuneKyaKiya.mp3');
 
 function firstQuestion() {
     $('.content').hide();

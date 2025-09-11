@@ -8,12 +8,12 @@ init();
 initBtn.onclick = () => {
   initBtn.style.display = "none";
   document.querySelector("#content").style.webkitFilter = "blur(0px)"
-  let bgSong = new Audio("/sound/ikLamha.mp3");
+  let bgSong = new Audio("sound/ikLamha.mp3");
   bgSong.play();
 }
 let isBoxOpen = false;
 document.querySelector("#name").onclick = function() {
-  let soundEffect = new Audio("/sound/mai nhi bataunga.mp3");
+  let soundEffect = new Audio("sound/mai nhi bataunga.mp3");
   if (isBoxOpen === false) {
     document.querySelector("#name").innerText = "Mai nhi bataunga😤";
     soundEffect.play();
