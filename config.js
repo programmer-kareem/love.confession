@@ -1,6 +1,6 @@
 const CONFIG = {
 titleWeb: "For You Only",
-introTitle: 'Dear Sidra🎀',
+introTitle: 'Dear cutie🎀',
 introDesc: "Me bahut hi khushnaseeb hun jo me aapko dekh paya, aur aapki ek jhalak hi kaafi thi mujhe aapka deewana banane ko",
 
 btnIntro: 'Tap to see more',
